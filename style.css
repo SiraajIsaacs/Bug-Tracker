@@ -1,0 +1,81 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #121212; /* Deep dark background */
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+}
+
+#Header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1f1f1f; /* Darker gray */
+    padding: 10px 20px;
+    border-bottom: 2px solid #00ffcc; /* Accent line */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+#bugtext {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background-color: #1f1f1f;
+    padding: 30px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+/* Styling the inputs inside #bugtext */
+#bugtext input, #bugtext select {
+    width: 100%;
+    padding: 8px;
+    background-color: #2b2b2b;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 4px;
+}
+
+button {
+    height: 35px; /* Increased slightly for better "clickability" */
+    width: 100px;
+    background-color: #00ffcc;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+button:hover {
+    background-color: #00d4aa;
+}
+
+button:active {
+    transform: scale(0.95); /* Little "pop" effect when clicked */
+}
+
+/* Your List Styling */
+#bugList {
+    padding: 0;
+    width: 350px;
+    margin: 20px auto;
+    list-style-type: none;
+}
+
+li {
+    display: flex;
+    justify-content: flex-start; /* Changed to left-aligned for readability */
+    align-items: center;
+    background-color: #252525;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 5px;
+    border-left: 5px solid #00ffcc; /* Visual indicator */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
